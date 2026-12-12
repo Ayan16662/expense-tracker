@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 550px;
+    margin: auto;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.sub {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.balance {
+    background: #2563eb;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.balance h1 {
+    margin-top: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.form, .history {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+li {
+    list-style: none;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+li button {
+    width: auto;
+    padding: 7px 12px;
+    background: #ef4444;
+}
+
+li button:hover {
+    background: #dc2626;
+}
+
+@media(max-width: 450px) {
+    .cards {
+        flex-direction: column;
+    }
+}
